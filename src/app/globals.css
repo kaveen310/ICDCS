@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+    --font-sinhala: "Noto Serif Sinhala", "Iskoola Pota", serif;
+    --font-tamil: "Noto Sans Tamil", "Latha", sans-serif;
+  }
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white text-slate-900 antialiased;
+  }
+
+  a,
+  button {
+    touch-action: manipulation;
+  }
+}
+
+/* Mouse pointer click ripple */
+.icdcs-cursor-ripple {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  border: 2px solid rgba(201, 154, 46, 0.75);
+  box-shadow: 0 0 12px rgba(217, 107, 24, 0.45);
+  pointer-events: none;
+  z-index: 9997;
+  transform: translate(-50%, -50%) scale(1);
+  animation: icdcsRipple 0.6s ease-out forwards;
+}
+
+@keyframes icdcsRipple {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(5);
+  }
+}
+
+/* Modern luminous glow utilities */
+.icdcs-card-glow {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.icdcs-card-glow:hover {
+  box-shadow:
+    0 12px 30px -10px rgba(15, 41, 74, 0.16),
+    0 0 22px -6px rgba(201, 154, 46, 0.35);
+}
+
+.icdcs-shimmer-text {
+  background: linear-gradient(90deg, #ffffff 0%, #e3b64b 45%, #f0822e 70%, #ffffff 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: icdcsShimmer 7s linear infinite;
+}
+
+@keyframes icdcsShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .icdcs-shimmer-text {
+    animation: none;
+    color: #ffffff;
+    background: none;
+  }
+  .icdcs-cursor-ripple {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

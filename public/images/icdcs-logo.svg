@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="ICDCS Official Logo">
+  <circle cx="60" cy="60" r="56" fill="#0F294A" stroke="#C99A2E" stroke-width="4"/>
+  <circle cx="60" cy="60" r="46" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+  <!-- Cooperative interlocking arcs representing unity, industry, construction, and sustainability -->
+  <path d="M36 68C36 51.4315 49.4315 38 66 38" stroke="#1E6B45" stroke-width="7" stroke-linecap="round"/>
+  <path d="M84 52C84 68.5685 70.5685 82 54 82" stroke="#D96B18" stroke-width="7" stroke-linecap="round"/>
+  <path d="M48 42L60 30L72 42" stroke="#C99A2E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="49" y="51" width="22" height="20" rx="3" fill="#7A1C24" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="60" y="102" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">ICDCS</text>
+</svg>
